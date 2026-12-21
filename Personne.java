@@ -4,7 +4,7 @@
  */
 
 /**
- *
+ *Classe representant une personne avec son nom et son age.
  * @author marin
  */
 public class Personne {
