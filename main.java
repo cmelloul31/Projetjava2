@@ -4,7 +4,7 @@
  */
 
 /**
- *
+ *Classe principale qui instancie Personne et appelle presenter().
  * @author marin
  */
 public class main {
