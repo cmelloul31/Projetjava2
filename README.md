@@ -32,3 +32,7 @@ TP Java visant à manipuler les classes, les objets et le gestionnaire de versio
 - Java
 - Git / GitHub
 - PowerShell / Bloc-notes
+
+## Exécution du projet
+1. Compiler les fichiers Java : `javac Personne.java main.java`
+2. Lancer le programme : `java main`
